@@ -10,10 +10,10 @@ from zoneinfo import ZoneInfo
 
 from flask import Flask, jsonify, render_template_string, request
 
-VERSION = "v1.0.0"
+VERSION = "v2.0.0"
 
 # Regla de negocio de la versión: días que trabaja el laboratorio (0 = lunes ... 6 = domingo).
-DIAS_LABORABLES = {0, 1, 2, 3, 4}  # v1: lunes a viernes
+DIAS_LABORABLES = {0, 1, 2, 3, 4, 5}  # v2: el laboratorio también trabaja los sábados
 
 DIAS_POR_TRABAJO = {"corona": 5, "puente": 8, "guarda": 3}
 DESCUENTO_URGENTE = 2
